@@ -1,0 +1,1 @@
+{"description":"Writes one line — the funniest excuse for skipping a meeting — to $MAKEFUN_OUTPUT_DIR/entry.txt.","license":"MIT","name":"funniest-excuse-skipping-meeting","private":true,"type":"module","version":"1.0.0"}
